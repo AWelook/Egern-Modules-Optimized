@@ -89,8 +89,8 @@
     "published_path": "modules/ad/didichuxing.yaml",
     "scripts": [],
     "dependencies": [],
-    "status": "published",
-    "upstream_sha256": "6fb275fdac5599c88c1bda47ee7f43dab25429fc1a9678b4013835436b1d2a40",
+    "status": "upstream-update",
+    "upstream_sha256": "41471a7c954565de19ae544a09474122aa737c33250d86bfba6a960a28ae2a34",
     "warnings": [],
     "conversion_notes": [],
     "published_sha256": "0f2838652856919f96606370182a65ecd77f2b1025cccc7d88e37cb14e7005bd"
