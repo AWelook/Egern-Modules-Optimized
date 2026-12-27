@@ -138,7 +138,7 @@
         "upstream_path": "upstream/ad/pinduoduo-ads/PinDuoDuo_remove_ads.js",
         "published_path": "scripts/ad/pinduoduo-ads/PinDuoDuo_remove_ads.js",
         "runtime": "egern-native",
-        "sha256": "63af2e44da24da11f5c1bc930aefdcef2ce16aa65293be3e80ba8520d46e9c58",
+        "sha256": "747dda49ad16c44dd8bf3e9237b67c55f5ae91acc1c338dfe6fcfea39174a4e9",
         "published_sha256": "170c4ad4a932255df2f76ef0f9d7cd149e2e9bdbc71cddfc53316727f3bf1d74"
       }
     ],
@@ -153,7 +153,7 @@
       }
     ],
     "status": "upstream-update",
-    "upstream_sha256": "4461c71b66c8725dcb659ab013915a92d647481b891b7dadb3181ed6c954feb4",
+    "upstream_sha256": "57dff0e88fcb4c901d5e73a2237a487a6245af50f4f1bb83f427765194fa2195",
     "warnings": [],
     "conversion_notes": [],
     "published_sha256": "50283f8050bfc73aa09600fca247bfdac59c2b5fb977bc2ffba2c72528afcffd"
